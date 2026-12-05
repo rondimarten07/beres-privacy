@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-12-05
 **App:** BERES — Smart Device Cleaner (`com.beres.devicecleaner`)
-**Contact:** dios.dev.five@gmail.com  
+**Contact:** rondimarten@gmail.com  
 **Terms of Service / Persyaratan Layanan:** [terms.html](terms.html)
 
 ---
@@ -74,7 +74,7 @@ If we change this policy, we will update the date at the top. If the changes are
 will also surface a notice inside the app before the new policy takes effect.
 
 ### Contact
-Questions about this privacy policy? Email us at dios.dev.five@gmail.com.
+Questions about this privacy policy? Email us at rondimarten@gmail.com.
 
 ---
 
@@ -147,4 +147,4 @@ Jika kami mengubah kebijakan ini, tanggal di bagian atas akan diperbarui. Jika p
 signifikan, kami akan menampilkan pemberitahuan di dalam aplikasi sebelum kebijakan baru berlaku.
 
 ### Kontak
-Ada pertanyaan tentang kebijakan privasi ini? Kirim email ke dios.dev.five@gmail.com.
+Ada pertanyaan tentang kebijakan privasi ini? Kirim email ke rondimarten@gmail.com.
