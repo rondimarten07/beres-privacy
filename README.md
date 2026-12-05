@@ -1,6 +1,6 @@
 # beres-privacy
 
-Privacy policy for **BERES — Smart Device Cleaner** (`com.beres.devicecleaner`).
+Privacy policy for **Beres** (`com.beres.devicecleaner`).
 
 Published via GitHub Pages:
 → https://rondimarten07.github.io/beres-privacy/
@@ -11,4 +11,4 @@ Linked from:
 
 Terms of Service (EN + ID): https://rondimarten07.github.io/beres-privacy/terms.html (`terms.html`)
 
-Edit `index.md` to update the policy. Changes go live automatically within a minute of pushing to `main`.
+Edit `index.html` (privacy policy) or `terms.html` (terms of service) to update the pages. Their sources live in the app repo under `play-store/web/`. Changes go live automatically within a minute of pushing to `main`.

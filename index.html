@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beres — Privacy Policy / Kebijakan Privasi</title>
+<meta name="description" content="Privacy Policy for Beres (com.beres.devicecleaner). Your photos and files are analyzed on your device and never uploaded.">
+<style>
+  :root {
+    --blue: #1E6BF0; --blue-d: #1550C4; --orange: #FF7A2A; --ink: #0F1A2E; --muted: #4F5F78;
+    --bg: #F4F7FD; --card: #FFFFFF; --line: #E2E8F1; --soft: #EAF1FE; --green: #1F9D6B;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #E8EEF9; --muted: #A9B6CC; --bg: #0C1220; --card: #141D2E; --line: #24304A; --soft: #172544; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+  body { margin: 0; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+         color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased; }
+  a { color: var(--blue); }
+  code { font-size: 0.88em; background: var(--soft); padding: 1px 6px; border-radius: 6px; word-break: break-word; }
+  header.top { position: sticky; top: 0; z-index: 5; backdrop-filter: saturate(1.4) blur(10px);
+               background: color-mix(in srgb, var(--bg) 82%, transparent); border-bottom: 1px solid var(--line); }
+  .bar { max-width: 860px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; letter-spacing: -0.3px; color: var(--ink); text-decoration: none; }
+  .langs { margin-left: auto; display: flex; gap: 4px; background: var(--soft); padding: 4px; border-radius: 999px; }
+  .langs a { text-decoration: none; font-weight: 700; font-size: 14px; padding: 6px 14px; border-radius: 999px; color: var(--muted); }
+  .langs a:hover { color: var(--ink); }
+  .hero { max-width: 860px; margin: 0 auto; padding: 48px 20px 8px; }
+  .hero h1 { margin: 0; font-size: clamp(30px, 5vw, 44px); line-height: 1.1; letter-spacing: -1.2px; }
+  .hero h1 em { font-style: normal; color: var(--orange); }
+  .meta { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .pill { font-size: 13.5px; font-weight: 600; color: var(--muted); background: var(--card); border: 1px solid var(--line); padding: 5px 12px; border-radius: 999px; }
+  .badges { max-width: 860px; margin: 20px auto 0; padding: 0 20px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  @media (max-width: 700px) { .badges { grid-template-columns: repeat(2, 1fr); } }
+  .badge { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 14px 16px; display: flex; gap: 12px; align-items: center; font-weight: 700; font-size: 14.5px; line-height: 1.3; }
+  .badge svg { flex: none; width: 34px; height: 34px; padding: 7px; border-radius: 11px; background: color-mix(in srgb, var(--green) 14%, transparent); stroke: var(--green); }
+  .badge small { display: block; font-weight: 500; color: var(--muted); font-size: 12.5px; }
+  main { max-width: 860px; margin: 0 auto; padding: 8px 20px 64px; }
+  section.lang { background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 28px clamp(20px, 4vw, 40px) 12px; margin-top: 24px; }
+  section.lang > h2 { margin: 0 0 6px; font-size: 24px; letter-spacing: -0.4px; display: flex; align-items: center; gap: 10px; }
+  section.lang > h2 .flag { font-size: 13px; font-weight: 800; letter-spacing: 1px; color: #fff; background: var(--blue); border-radius: 8px; padding: 3px 8px; }
+  .summary { margin: 18px 0 8px; padding: 16px 18px; border-radius: 16px; background: var(--soft); border-left: 4px solid var(--orange); }
+  .summary strong { display: block; margin-bottom: 4px; }
+  .summary ul { margin: 6px 0 0; padding-left: 20px; }
+  nav.toc { margin: 18px 0 4px; }
+  nav.toc ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 28px; font-size: 15px; }
+  @media (max-width: 600px) { nav.toc ol { columns: 1; } }
+  nav.toc a { text-decoration: none; }
+  nav.toc a:hover { text-decoration: underline; }
+  h3 { margin: 30px 0 6px; font-size: 18px; letter-spacing: -0.2px; display: flex; gap: 10px; align-items: baseline; }
+  h3 .n { color: var(--blue); font-variant-numeric: tabular-nums; min-width: 1.6em; }
+  section.lang p, section.lang li { color: color-mix(in srgb, var(--ink) 88%, var(--muted)); }
+  section.lang ul { padding-left: 22px; }
+  section.lang li { margin: 4px 0; }
+  .warn { padding: 14px 16px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--orange) 45%, transparent);
+          background: color-mix(in srgb, var(--orange) 9%, transparent); }
+  .ok { padding: 14px 16px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--green) 40%, transparent);
+        background: color-mix(in srgb, var(--green) 8%, transparent); }
+  footer { max-width: 860px; margin: 0 auto; padding: 0 20px 48px; color: var(--muted); font-size: 14px; text-align: center; }
+  .top-link { display: inline-block; margin: 14px 0 18px; font-size: 14px; font-weight: 600; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="#">
+      <svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true">
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F7BF7"/><stop offset="1" stop-color="#1550C4"/></linearGradient>
+          <radialGradient id="ball" gradientUnits="userSpaceOnUse" cx="75.2" cy="24.6" r="12"><stop offset="0" stop-color="#FFC48A"/><stop offset="0.55" stop-color="#FF8A3D"/><stop offset="1" stop-color="#F06A18"/></radialGradient>
+        </defs>
+        <rect width="100" height="100" rx="26" fill="url(#bg)"/>
+        <rect x="22" y="22" width="56" height="56" rx="16" fill="#fff" fill-opacity="0.16" transform="rotate(-9 50 50)"/>
+        <path d="M27 51 L42 66 L67 37" transform="translate(2 3.5)" stroke="#0E3E9E" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <path d="M27 51 L42 66 L67 37" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <circle cx="80" cy="30.5" r="8" fill="#0E3E9E"/><circle cx="78" cy="27" r="8" fill="url(#ball)"/>
+        <circle cx="75.5" cy="24.5" r="2.4" fill="#fff" fill-opacity=".85"/>
+      </svg>
+      Beres
+    </a>
+    <div class="langs" role="navigation" aria-label="Language">
+      <a href="#en" hreflang="en">English</a>
+      <a href="#id" hreflang="id">Indonesia</a>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>Privacy Policy<br><em>Kebijakan Privasi</em></h1>
+  <div class="meta">
+    <span class="pill">Last updated / Diperbarui: 5 December 2026</span>
+    <span class="pill">App: Beres (com.beres.devicecleaner)</span>
+    <span class="pill">Contact: <a href="mailto:rondimarten@gmail.com">rondimarten@gmail.com</a></span>
+  </div>
+</div>
+
+<div class="badges" aria-hidden="true">
+  <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><div>On your device<small>Di perangkatmu</small></div></div>
+  <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 20h16"/><path d="M3 3l18 18"/></svg><div>Nothing uploaded<small>Tidak ada yang diunggah</small></div></div>
+  <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/><path d="M4 4l16 16"/></svg><div>No account<small>Tanpa akun</small></div></div>
+  <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><div>Never sold<small>Tidak pernah dijual</small></div></div>
+</div>
+
+<main>
+
+<!-- ============================== ENGLISH ============================== -->
+<section class="lang" id="en" lang="en">
+  <h2><span class="flag">EN</span> English</h2>
+
+  <div class="summary">
+    <strong>In short</strong>
+    <ul>
+      <li>Beres analyzes your photos, videos and files <b>on your device</b>. It never uploads, shares or sells them.</li>
+      <li>Beres has no account system and no analytics of its own.</li>
+      <li>The free version shows ads from Google AdMob, which collects some data for ads. Beres Pro has no ads.</li>
+    </ul>
+  </div>
+
+  <nav class="toc" aria-label="Contents">
+    <ol>
+      <li><a href="#en-1">What Beres does</a></li>
+      <li><a href="#en-2">What Beres collects</a></li>
+      <li><a href="#en-3">Ads (free version only)</a></li>
+      <li><a href="#en-4">Purchases</a></li>
+      <li><a href="#en-5">Permissions</a></li>
+      <li><a href="#en-6">Your choices and rights</a></li>
+      <li><a href="#en-7">Deletions are permanent</a></li>
+      <li><a href="#en-8">Children</a></li>
+      <li><a href="#en-9">Changes to this policy</a></li>
+      <li><a href="#en-10">Contact</a></li>
+    </ol>
+  </nav>
+
+  <h3 id="en-1"><span class="n">1.</span>What Beres does</h3>
+  <p>Beres analyzes the photos, videos and files you allow it to access, <b>on your device only</b>, to help you find duplicate photos and videos, similar photos, large files and likely screenshots. You review the results and choose what to delete. Beres never deletes anything without your explicit approval and Android's system confirmation.</p>
+
+  <h3 id="en-2"><span class="n">2.</span>What Beres collects</h3>
+  <div class="ok"><p>Beres itself does <b>not</b> upload, share or sell your media, file names, folders or any personal data. Beres has no account system, no telemetry and no analytics SDK of its own.</p></div>
+  <p>Beres stores the following data <b>only on your device</b>:</p>
+  <ul>
+    <li>A cache of content fingerprints (hashes) of your photos and videos, so later scans are faster.</li>
+    <li>A local history of scans and cleanups (counts, sizes, timestamps), shown in the History screen.</li>
+    <li>Your app settings (theme, language, consent preferences, selected folder) and, if you buy it, whether Beres Pro is active.</li>
+  </ul>
+  <p>This data is excluded from Android cloud backups and is deleted automatically when you uninstall the app or clear its storage in Android Settings.</p>
+
+  <h3 id="en-3"><span class="n">3.</span>Ads (free version only)</h3>
+  <p>The free version shows ads served by <b>Google AdMob</b>. Google may collect the following to show and measure ads and to prevent fraud:</p>
+  <ul>
+    <li>Your device's advertising ID (you can reset it or opt out in Android Settings → Privacy → Ads)</li>
+    <li>Approximate location derived from your IP address</li>
+    <li>App interactions with ads</li>
+    <li>Crash and diagnostic information from the ads SDK</li>
+  </ul>
+  <p>Learn more at <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>. In the EEA, UK and Switzerland, Beres asks for your consent through a Google-managed dialog on first launch. You can change your choice at any time in <b>Settings → Ad privacy choices</b>.</p>
+  <p>Buying <b>Beres Pro</b> removes ads and the related data collection described above.</p>
+
+  <h3 id="en-4"><span class="n">4.</span>Purchases</h3>
+  <p>Beres Pro is sold through <b>Google Play Billing</b>. Purchase, renewal and refund data is handled by Google Play under its own terms (<a href="https://play.google.com/about/play-terms/">play.google.com/about/play-terms</a>). Beres only sees whether Pro is active for your Google account on the current device; it does not see your name, email or payment method.</p>
+
+  <h3 id="en-5"><span class="n">5.</span>Permissions</h3>
+  <p>Beres requests only the permissions it needs:</p>
+  <ul>
+    <li><code>READ_MEDIA_IMAGES</code> / <code>READ_MEDIA_VIDEO</code>: to list the photos and videos you choose to scan.</li>
+    <li><code>READ_MEDIA_VISUAL_USER_SELECTED</code> (Android 14+): when you grant partial access, Beres only sees the photos and videos you select, and shows this clearly in the app.</li>
+    <li>Access to a folder you pick with Android's <b>Storage Access Framework</b>: used only for the "Files in a folder" feature, limited to the folder you chose.</li>
+    <li><code>com.google.android.gms.permission.AD_ID</code>: used by the Google Mobile Ads SDK to serve ads.</li>
+  </ul>
+  <p>Beres does <b>not</b> request "All files access", location, camera, microphone, contacts, SMS or any other permission. Deletions always go through Android's system approval dialog or the folder provider's delete flow, so Beres cannot delete anything behind your back.</p>
+
+  <h3 id="en-6"><span class="n">6.</span>Your choices and rights</h3>
+  <ul>
+    <li><b>Ads consent:</b> change it any time in Beres → Settings → Ad privacy choices (where required).</li>
+    <li><b>Advertising ID:</b> reset or delete it in Android Settings → Privacy → Ads.</li>
+    <li><b>Data on your device:</b> clear it in Android Settings → Apps → Beres → Storage, or uninstall the app.</li>
+    <li><b>Data collected by Google for ads:</b> manage it through your Google account and Google's privacy tools.</li>
+    <li><b>Questions or requests</b> (for example access, correction or deletion under the GDPR or Indonesia's Personal Data Protection Law): email us at the address below. Because Beres does not keep your personal data on any server, there is usually nothing for us to retrieve or delete.</li>
+  </ul>
+
+  <h3 id="en-7"><span class="n">7.</span>Deletions are permanent</h3>
+  <div class="warn"><p>Files you confirm for deletion are removed by Android. Beres cannot recover them, so please review carefully before approving.</p></div>
+
+  <h3 id="en-8"><span class="n">8.</span>Children</h3>
+  <p>Beres is a general-audience utility and is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+  <h3 id="en-9"><span class="n">9.</span>Changes to this policy</h3>
+  <p>If we change this policy, we will update the date at the top. If the changes are significant, we will also show a notice in the app before the new policy takes effect.</p>
+
+  <h3 id="en-10"><span class="n">10.</span>Contact</h3>
+  <p>Questions about this privacy policy? Email <a href="mailto:rondimarten@gmail.com">rondimarten@gmail.com</a>. See also our <a href="terms.html">Terms of Service</a>.</p>
+
+  <a class="top-link" href="#">↑ Back to top</a>
+</section>
+
+<!-- ============================== INDONESIA ============================== -->
+<section class="lang" id="id" lang="id">
+  <h2><span class="flag">ID</span> Bahasa Indonesia</h2>
+
+  <div class="summary">
+    <strong>Ringkasnya</strong>
+    <ul>
+      <li>Beres menganalisis foto, video, dan file kamu <b>di perangkatmu</b>. Beres tidak pernah mengunggah, membagikan, atau menjualnya.</li>
+      <li>Beres tidak punya sistem akun dan tidak punya analitik sendiri.</li>
+      <li>Versi gratis menampilkan iklan dari Google AdMob, yang mengumpulkan sebagian data untuk iklan. Beres Pro tanpa iklan.</li>
+    </ul>
+  </div>
+
+  <nav class="toc" aria-label="Daftar isi">
+    <ol>
+      <li><a href="#id-1">Apa yang dilakukan Beres</a></li>
+      <li><a href="#id-2">Apa yang dikumpulkan Beres</a></li>
+      <li><a href="#id-3">Iklan (hanya versi gratis)</a></li>
+      <li><a href="#id-4">Pembelian</a></li>
+      <li><a href="#id-5">Izin</a></li>
+      <li><a href="#id-6">Pilihan dan hakmu</a></li>
+      <li><a href="#id-7">Penghapusan bersifat permanen</a></li>
+      <li><a href="#id-8">Anak-anak</a></li>
+      <li><a href="#id-9">Perubahan kebijakan</a></li>
+      <li><a href="#id-10">Kontak</a></li>
+    </ol>
+  </nav>
+
+  <h3 id="id-1"><span class="n">1.</span>Apa yang dilakukan Beres</h3>
+  <p>Beres menganalisis foto, video, dan file yang kamu izinkan untuk diakses, <b>hanya di perangkatmu</b>, untuk membantumu menemukan foto dan video duplikat, foto mirip, file besar, dan kemungkinan screenshot. Kamu meninjau hasilnya dan memilih apa yang akan dihapus. Beres tidak pernah menghapus apa pun tanpa persetujuan eksplisit darimu dan konfirmasi sistem Android.</p>
+
+  <h3 id="id-2"><span class="n">2.</span>Apa yang dikumpulkan Beres</h3>
+  <div class="ok"><p>Beres sendiri <b>tidak</b> mengunggah, membagikan, atau menjual media, nama file, folder, atau data pribadi apa pun. Beres tidak punya sistem akun, tidak punya telemetri, dan tidak punya SDK analitik sendiri.</p></div>
+  <p>Beres menyimpan data berikut <b>hanya di perangkatmu</b>:</p>
+  <ul>
+    <li>Cache sidik jari konten (hash) foto dan video, agar pemindaian berikutnya lebih cepat.</li>
+    <li>Riwayat lokal pemindaian dan pembersihan (jumlah, ukuran, waktu) yang ditampilkan di layar Riwayat.</li>
+    <li>Setelan aplikasi (tema, bahasa, preferensi persetujuan, folder terpilih) dan, jika kamu membelinya, status aktif Beres Pro.</li>
+  </ul>
+  <p>Data ini dikecualikan dari pencadangan cloud Android dan terhapus otomatis ketika kamu meng-uninstall aplikasi atau menghapus datanya di Setelan Android.</p>
+
+  <h3 id="id-3"><span class="n">3.</span>Iklan (hanya versi gratis)</h3>
+  <p>Versi gratis menampilkan iklan dari <b>Google AdMob</b>. Google dapat mengumpulkan hal berikut untuk menampilkan dan mengukur iklan serta mencegah penipuan:</p>
+  <ul>
+    <li>ID iklan perangkatmu (bisa di-reset atau dinonaktifkan di Setelan Android → Privasi → Iklan)</li>
+    <li>Perkiraan lokasi yang disimpulkan dari alamat IP</li>
+    <li>Interaksi aplikasi dengan iklan</li>
+    <li>Informasi crash dan diagnostik dari SDK iklan</li>
+  </ul>
+  <p>Baca selengkapnya di <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>. Di EEA, Inggris Raya, dan Swiss, Beres meminta persetujuanmu melalui dialog yang dikelola Google saat pertama kali dibuka. Kamu bisa mengubah pilihan kapan saja di <b>Setelan → Pilihan privasi iklan</b>.</p>
+  <p>Membeli <b>Beres Pro</b> menghilangkan iklan beserta pengumpulan data terkait di atas.</p>
+
+  <h3 id="id-4"><span class="n">4.</span>Pembelian</h3>
+  <p>Beres Pro dijual melalui <b>Google Play Billing</b>. Data pembelian, perpanjangan, dan pengembalian dana ditangani Google Play sesuai ketentuan mereka sendiri (<a href="https://play.google.com/about/play-terms/">play.google.com/about/play-terms</a>). Beres hanya melihat apakah Pro aktif untuk akun Google-mu di perangkat ini; Beres tidak melihat nama, email, atau metode pembayaranmu.</p>
+
+  <h3 id="id-5"><span class="n">5.</span>Izin</h3>
+  <p>Beres hanya meminta izin yang dibutuhkan:</p>
+  <ul>
+    <li><code>READ_MEDIA_IMAGES</code> / <code>READ_MEDIA_VIDEO</code>: untuk menampilkan foto dan video yang akan dipindai.</li>
+    <li><code>READ_MEDIA_VISUAL_USER_SELECTED</code> (Android 14+): jika kamu memberi akses sebagian, Beres hanya melihat foto dan video yang kamu pilih, dan hal ini terlihat jelas di aplikasi.</li>
+    <li>Akses ke folder yang kamu pilih lewat <b>Storage Access Framework</b> Android: hanya untuk fitur "File dalam folder", terbatas pada folder yang kamu pilih.</li>
+    <li><code>com.google.android.gms.permission.AD_ID</code>: dipakai oleh Google Mobile Ads SDK untuk menayangkan iklan.</li>
+  </ul>
+  <p>Beres <b>tidak</b> meminta "Akses semua file", lokasi, kamera, mikrofon, kontak, SMS, atau izin lain. Penghapusan selalu melalui dialog persetujuan sistem Android atau alur hapus dari penyedia folder, jadi Beres tidak bisa menghapus apa pun secara diam-diam.</p>
+
+  <h3 id="id-6"><span class="n">6.</span>Pilihan dan hakmu</h3>
+  <ul>
+    <li><b>Persetujuan iklan:</b> ubah kapan saja di Beres → Setelan → Pilihan privasi iklan (jika diwajibkan di wilayahmu).</li>
+    <li><b>ID iklan:</b> reset atau hapus di Setelan Android → Privasi → Iklan.</li>
+    <li><b>Data di perangkatmu:</b> hapus di Setelan Android → Aplikasi → Beres → Penyimpanan, atau uninstall aplikasi.</li>
+    <li><b>Data yang dikumpulkan Google untuk iklan:</b> kelola lewat akun Google dan alat privasi Google.</li>
+    <li><b>Pertanyaan atau permintaan</b> (misalnya akses, perbaikan, atau penghapusan data menurut GDPR atau UU Pelindungan Data Pribadi Indonesia): kirim email ke alamat di bawah. Karena Beres tidak menyimpan data pribadimu di server mana pun, biasanya tidak ada data yang perlu kami ambil atau hapus.</li>
+  </ul>
+
+  <h3 id="id-7"><span class="n">7.</span>Penghapusan bersifat permanen</h3>
+  <div class="warn"><p>File yang kamu konfirmasi untuk dihapus akan dihapus oleh Android. Beres tidak bisa memulihkannya, jadi periksa dengan cermat sebelum menyetujui.</p></div>
+
+  <h3 id="id-8"><span class="n">8.</span>Anak-anak</h3>
+  <p>Beres adalah aplikasi utilitas untuk umum dan tidak ditujukan untuk anak-anak di bawah 13 tahun. Kami tidak dengan sengaja mengumpulkan informasi pribadi dari anak-anak.</p>
+
+  <h3 id="id-9"><span class="n">9.</span>Perubahan kebijakan</h3>
+  <p>Jika kami mengubah kebijakan ini, tanggal di bagian atas akan diperbarui. Jika perubahannya signifikan, kami juga akan menampilkan pemberitahuan di aplikasi sebelum kebijakan baru berlaku.</p>
+
+  <h3 id="id-10"><span class="n">10.</span>Kontak</h3>
+  <p>Ada pertanyaan tentang kebijakan privasi ini? Kirim email ke <a href="mailto:rondimarten@gmail.com">rondimarten@gmail.com</a>. Lihat juga <a href="terms.html">Persyaratan Layanan</a> kami.</p>
+
+  <a class="top-link" href="#">↑ Kembali ke atas</a>
+</section>
+
+</main>
+
+<footer>
+  © 2026 Beres · <a href="terms.html">Terms of Service / Persyaratan Layanan</a> · <a href="mailto:rondimarten@gmail.com">rondimarten@gmail.com</a>
+</footer>
+
+</body>
+</html>
