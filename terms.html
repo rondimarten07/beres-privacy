@@ -52,12 +52,60 @@
   footer { max-width: 860px; margin: 0 auto; padding: 0 20px 48px; color: var(--muted); font-size: 14px; text-align: center; }
   .top-link { display: inline-block; margin: 14px 0 18px; font-size: 14px; font-weight: 600; text-decoration: none; }
 </style>
+<style>
+  /* One language at a time (JS on). Without JS both stay visible. */
+  html.js.lang-en [data-lang="id"], html.js.lang-id [data-lang="en"] { display: none !important; }
+  .langs a.active { background: var(--card); color: var(--ink); box-shadow: 0 1px 4px rgba(15, 26, 46, 0.12); }
+</style>
+<script>
+  (function () {
+    var root = document.documentElement, current = "en";
+    root.classList.add("js");
+    function fromHash() {
+      var h = location.hash.slice(1);
+      if (h.indexOf("id") === 0) return "id";
+      if (h.indexOf("en") === 0) return "en";
+      return null;
+    }
+    function apply(lang) {
+      current = lang;
+      root.classList.remove("lang-en", "lang-id");
+      root.classList.add("lang-" + lang);
+      root.lang = lang;
+      var links = document.querySelectorAll(".langs a");
+      for (var i = 0; i < links.length; i++) {
+        var on = links[i].getAttribute("data-l") === lang;
+        links[i].classList.toggle("active", on);
+        links[i].setAttribute("aria-current", on ? "true" : "false");
+      }
+      var x = document.querySelectorAll("a[data-xlink]");
+      for (var j = 0; j < x.length; j++) x[j].href = x[j].getAttribute("data-xlink") + (lang === "id" ? "#id" : "");
+    }
+    apply(fromHash() || "en");
+    window.addEventListener("hashchange", function () { var l = fromHash(); if (l) apply(l); });
+    document.addEventListener("DOMContentLoaded", function () {
+      apply(current);
+      // "#id" / "#en" only pick a language; start at the top instead of jumping to the section.
+      if (location.hash === "#id" || location.hash === "#en") setTimeout(function () { window.scrollTo(0, 0); }, 0);
+      var links = document.querySelectorAll(".langs a");
+      for (var i = 0; i < links.length; i++) {
+        links[i].addEventListener("click", function (e) {
+          e.preventDefault();
+          var l = this.getAttribute("data-l");
+          history.replaceState(null, "", l === "id" ? "#id" : location.pathname);
+          apply(l);
+          window.scrollTo(0, 0);
+        });
+      }
+    });
+  })();
+</script>
 </head>
 <body>
 
-<header class="top">
+<header class="top" id="top">
   <div class="bar">
-    <a class="brand" href="#">
+    <a class="brand" href="#top">
       <svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true">
         <defs>
           <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F7BF7"/><stop offset="1" stop-color="#1550C4"/></linearGradient>
@@ -73,26 +121,26 @@
       Beres
     </a>
     <div class="langs" role="navigation" aria-label="Language">
-      <a href="#en" hreflang="en">English</a>
-      <a href="#id" hreflang="id">Indonesia</a>
+      <a href="#en" hreflang="en" data-l="en">English</a>
+      <a href="#id" hreflang="id" data-l="id">Indonesia</a>
     </div>
   </div>
 </header>
 
 <div class="hero">
-  <h1>Terms of Service<br><em>Persyaratan Layanan</em></h1>
+  <h1><span data-lang="en">Terms of <em>Service</em></span><span data-lang="id">Persyaratan <em>Layanan</em></span></h1>
   <div class="meta">
-    <span class="pill">Effective / Berlaku: 5 December 2026</span>
+    <span class="pill"><span data-lang="en">Effective: 5 December 2026</span><span data-lang="id">Berlaku: 5 Desember 2026</span></span>
     <span class="pill">App: Beres (com.beres.devicecleaner)</span>
     <span class="pill">Developer: RonDev Solutions</span>
-    <span class="pill">Contact: <a href="mailto:rondimarten@gmail.com">rondimarten@gmail.com</a></span>
+    <span class="pill"><span data-lang="en">Contact:</span><span data-lang="id">Kontak:</span> <a href="mailto:rondimarten@gmail.com">rondimarten@gmail.com</a></span>
   </div>
 </div>
 
 <main>
 
 <!-- ============================== ENGLISH ============================== -->
-<section class="lang" id="en" lang="en">
+<section class="lang" id="en" lang="en" data-lang="en">
   <h2><span class="flag">EN</span> English</h2>
 
   <div class="summary">
@@ -178,11 +226,11 @@
   <h3 id="en-14"><span class="n">14.</span>Contact</h3>
   <p>RonDev Solutions. Questions about these Terms or Beres Pro: <a href="mailto:rondimarten@gmail.com">rondimarten@gmail.com</a>.</p>
 
-  <a class="top-link" href="#">↑ Back to top</a>
+  <a class="top-link" href="#top">↑ Back to top</a>
 </section>
 
 <!-- ============================== INDONESIA ============================== -->
-<section class="lang" id="id" lang="id">
+<section class="lang" id="id" lang="id" data-lang="id">
   <h2><span class="flag">ID</span> Bahasa Indonesia</h2>
 
   <div class="summary">
@@ -251,7 +299,7 @@
   <p>Beres menggunakan Google Play (instalasi, pembaruan, dan pembayaran) serta Google AdMob dengan User Messaging Platform (iklan dan persetujuan di versi gratis). Penggunaan layanan ini juga diatur oleh ketentuan Google: <a href="https://play.google.com/about/play-terms/">Persyaratan Layanan Google Play</a> dan <a href="https://policies.google.com/technologies/ads">Cara Google menggunakan informasi dari situs atau aplikasi yang menggunakan layanannya</a>.</p>
 
   <h3 id="id-9"><span class="n">9.</span>Privasi</h3>
-  <p>Cara Beres menangani data dijelaskan di <a href="./">Kebijakan Privasi</a>. Singkatnya: media kamu dianalisis di perangkat, Beres tidak punya sistem akun, dan Beres sendiri tidak mengunggah foto, file, atau nama file kamu.</p>
+  <p>Cara Beres menangani data dijelaskan di <a href="./#id">Kebijakan Privasi</a>. Singkatnya: media kamu dianalisis di perangkat, Beres tidak punya sistem akun, dan Beres sendiri tidak mengunggah foto, file, atau nama file kamu.</p>
 
   <h3 id="id-10"><span class="n">10.</span>Penafian</h3>
   <p>Beres disediakan "sebagaimana adanya" dan "sebagaimana tersedia". Kami berusaha keras agar Beres akurat dan aman, tetapi kami tidak menjamin Beres bebas dari kesalahan, bahwa setiap duplikat atau foto mirip pasti ditemukan, atau bahwa hasilnya sesuai kebutuhanmu. Tidak ada dalam Persyaratan ini yang membatasi hakmu sebagai konsumen yang tidak dapat dikecualikan oleh hukum.</p>
@@ -268,13 +316,13 @@
   <h3 id="id-14"><span class="n">14.</span>Kontak</h3>
   <p>RonDev Solutions. Pertanyaan tentang Persyaratan ini atau Beres Pro: <a href="mailto:rondimarten@gmail.com">rondimarten@gmail.com</a>.</p>
 
-  <a class="top-link" href="#">↑ Kembali ke atas</a>
+  <a class="top-link" href="#top">↑ Kembali ke atas</a>
 </section>
 
 </main>
 
 <footer>
-  © 2026 RonDev Solutions · Beres · <a href="./">Privacy Policy / Kebijakan Privasi</a> · <a href="mailto:rondimarten@gmail.com">rondimarten@gmail.com</a>
+  © 2026 RonDev Solutions · Beres · <a href="./" data-xlink="./"><span data-lang="en">Privacy Policy</span><span data-lang="id">Kebijakan Privasi</span></a> · <a href="mailto:rondimarten@gmail.com">rondimarten@gmail.com</a>
 </footer>
 
 </body>

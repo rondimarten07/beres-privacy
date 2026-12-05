@@ -60,12 +60,60 @@
   footer { max-width: 860px; margin: 0 auto; padding: 0 20px 48px; color: var(--muted); font-size: 14px; text-align: center; }
   .top-link { display: inline-block; margin: 14px 0 18px; font-size: 14px; font-weight: 600; text-decoration: none; }
 </style>
+<style>
+  /* One language at a time (JS on). Without JS both stay visible. */
+  html.js.lang-en [data-lang="id"], html.js.lang-id [data-lang="en"] { display: none !important; }
+  .langs a.active { background: var(--card); color: var(--ink); box-shadow: 0 1px 4px rgba(15, 26, 46, 0.12); }
+</style>
+<script>
+  (function () {
+    var root = document.documentElement, current = "en";
+    root.classList.add("js");
+    function fromHash() {
+      var h = location.hash.slice(1);
+      if (h.indexOf("id") === 0) return "id";
+      if (h.indexOf("en") === 0) return "en";
+      return null;
+    }
+    function apply(lang) {
+      current = lang;
+      root.classList.remove("lang-en", "lang-id");
+      root.classList.add("lang-" + lang);
+      root.lang = lang;
+      var links = document.querySelectorAll(".langs a");
+      for (var i = 0; i < links.length; i++) {
+        var on = links[i].getAttribute("data-l") === lang;
+        links[i].classList.toggle("active", on);
+        links[i].setAttribute("aria-current", on ? "true" : "false");
+      }
+      var x = document.querySelectorAll("a[data-xlink]");
+      for (var j = 0; j < x.length; j++) x[j].href = x[j].getAttribute("data-xlink") + (lang === "id" ? "#id" : "");
+    }
+    apply(fromHash() || "en");
+    window.addEventListener("hashchange", function () { var l = fromHash(); if (l) apply(l); });
+    document.addEventListener("DOMContentLoaded", function () {
+      apply(current);
+      // "#id" / "#en" only pick a language; start at the top instead of jumping to the section.
+      if (location.hash === "#id" || location.hash === "#en") setTimeout(function () { window.scrollTo(0, 0); }, 0);
+      var links = document.querySelectorAll(".langs a");
+      for (var i = 0; i < links.length; i++) {
+        links[i].addEventListener("click", function (e) {
+          e.preventDefault();
+          var l = this.getAttribute("data-l");
+          history.replaceState(null, "", l === "id" ? "#id" : location.pathname);
+          apply(l);
+          window.scrollTo(0, 0);
+        });
+      }
+    });
+  })();
+</script>
 </head>
 <body>
 
-<header class="top">
+<header class="top" id="top">
   <div class="bar">
-    <a class="brand" href="#">
+    <a class="brand" href="#top">
       <svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true">
         <defs>
           <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F7BF7"/><stop offset="1" stop-color="#1550C4"/></linearGradient>
@@ -81,33 +129,33 @@
       Beres
     </a>
     <div class="langs" role="navigation" aria-label="Language">
-      <a href="#en" hreflang="en">English</a>
-      <a href="#id" hreflang="id">Indonesia</a>
+      <a href="#en" hreflang="en" data-l="en">English</a>
+      <a href="#id" hreflang="id" data-l="id">Indonesia</a>
     </div>
   </div>
 </header>
 
 <div class="hero">
-  <h1>Privacy Policy<br><em>Kebijakan Privasi</em></h1>
+  <h1><span data-lang="en">Privacy <em>Policy</em></span><span data-lang="id">Kebijakan <em>Privasi</em></span></h1>
   <div class="meta">
-    <span class="pill">Last updated / Diperbarui: 5 December 2026</span>
+    <span class="pill"><span data-lang="en">Last updated: 5 December 2026</span><span data-lang="id">Diperbarui: 5 Desember 2026</span></span>
     <span class="pill">App: Beres (com.beres.devicecleaner)</span>
     <span class="pill">Developer: RonDev Solutions</span>
-    <span class="pill">Contact: <a href="mailto:rondimarten@gmail.com">rondimarten@gmail.com</a></span>
+    <span class="pill"><span data-lang="en">Contact:</span><span data-lang="id">Kontak:</span> <a href="mailto:rondimarten@gmail.com">rondimarten@gmail.com</a></span>
   </div>
 </div>
 
 <div class="badges" aria-hidden="true">
-  <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><div>On your device<small>Di perangkatmu</small></div></div>
-  <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 20h16"/><path d="M3 3l18 18"/></svg><div>Nothing uploaded<small>Tidak ada yang diunggah</small></div></div>
-  <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/><path d="M4 4l16 16"/></svg><div>No account<small>Tanpa akun</small></div></div>
-  <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><div>Never sold<small>Tidak pernah dijual</small></div></div>
+  <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><div><span data-lang="en">On your device</span><span data-lang="id">Di perangkatmu</span></div></div>
+  <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 20h16"/><path d="M3 3l18 18"/></svg><div><span data-lang="en">Nothing uploaded</span><span data-lang="id">Tidak ada yang diunggah</span></div></div>
+  <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/><path d="M4 4l16 16"/></svg><div><span data-lang="en">No account</span><span data-lang="id">Tanpa akun</span></div></div>
+  <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><div><span data-lang="en">Never sold</span><span data-lang="id">Tidak pernah dijual</span></div></div>
 </div>
 
 <main>
 
 <!-- ============================== ENGLISH ============================== -->
-<section class="lang" id="en" lang="en">
+<section class="lang" id="en" lang="en" data-lang="en">
   <h2><span class="flag">EN</span> English</h2>
 
   <div class="summary">
@@ -192,11 +240,11 @@
   <h3 id="en-10"><span class="n">10.</span>Contact</h3>
   <p>Beres is developed by <b>RonDev Solutions</b>, which is responsible for this policy (the data controller). Questions about this privacy policy? Email <a href="mailto:rondimarten@gmail.com">rondimarten@gmail.com</a>. See also our <a href="terms.html">Terms of Service</a>.</p>
 
-  <a class="top-link" href="#">↑ Back to top</a>
+  <a class="top-link" href="#top">↑ Back to top</a>
 </section>
 
 <!-- ============================== INDONESIA ============================== -->
-<section class="lang" id="id" lang="id">
+<section class="lang" id="id" lang="id" data-lang="id">
   <h2><span class="flag">ID</span> Bahasa Indonesia</h2>
 
   <div class="summary">
@@ -279,15 +327,15 @@
   <p>Jika kami mengubah kebijakan ini, tanggal di bagian atas akan diperbarui. Jika perubahannya signifikan, kami juga akan menampilkan pemberitahuan di aplikasi sebelum kebijakan baru berlaku.</p>
 
   <h3 id="id-10"><span class="n">10.</span>Kontak</h3>
-  <p>Beres dikembangkan oleh <b>RonDev Solutions</b>, yang bertanggung jawab atas kebijakan ini (pengendali data). Ada pertanyaan tentang kebijakan privasi ini? Kirim email ke <a href="mailto:rondimarten@gmail.com">rondimarten@gmail.com</a>. Lihat juga <a href="terms.html">Persyaratan Layanan</a> kami.</p>
+  <p>Beres dikembangkan oleh <b>RonDev Solutions</b>, yang bertanggung jawab atas kebijakan ini (pengendali data). Ada pertanyaan tentang kebijakan privasi ini? Kirim email ke <a href="mailto:rondimarten@gmail.com">rondimarten@gmail.com</a>. Lihat juga <a href="terms.html#id">Persyaratan Layanan</a> kami.</p>
 
-  <a class="top-link" href="#">↑ Kembali ke atas</a>
+  <a class="top-link" href="#top">↑ Kembali ke atas</a>
 </section>
 
 </main>
 
 <footer>
-  © 2026 RonDev Solutions · Beres · <a href="terms.html">Terms of Service / Persyaratan Layanan</a> · <a href="mailto:rondimarten@gmail.com">rondimarten@gmail.com</a>
+  © 2026 RonDev Solutions · Beres · <a href="terms.html" data-xlink="terms.html"><span data-lang="en">Terms of Service</span><span data-lang="id">Persyaratan Layanan</span></a> · <a href="mailto:rondimarten@gmail.com">rondimarten@gmail.com</a>
 </footer>
 
 </body>
