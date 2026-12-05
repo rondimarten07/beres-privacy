@@ -1,8 +1,9 @@
 # BERES — Privacy Policy
 
-**Last updated:** 2026-11-23
+**Last updated:** 2026-12-05
 **App:** BERES — Smart Device Cleaner (`com.beres.devicecleaner`)
-**Contact:** dios.dev.five@gmail.com
+**Contact:** dios.dev.five@gmail.com  
+**Terms of Service / Persyaratan Layanan:** [terms.html](terms.html)
 
 ---
 
@@ -73,7 +74,7 @@ If we change this policy, we will update the date at the top. If the changes are
 will also surface a notice inside the app before the new policy takes effect.
 
 ### Contact
-Questions about this privacy policy? Email us at _[REPLACE with your support email]_.
+Questions about this privacy policy? Email us at dios.dev.five@gmail.com.
 
 ---
 

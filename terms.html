@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beres — Terms of Service / Persyaratan Layanan</title>
+<meta name="description" content="Terms of Service for Beres (com.beres.devicecleaner), the on-device storage cleaner for Android.">
+<style>
+  :root {
+    --blue: #1E6BF0; --blue-d: #1550C4; --orange: #FF7A2A; --ink: #0F1A2E; --muted: #4F5F78;
+    --bg: #F4F7FD; --card: #FFFFFF; --line: #E2E8F1; --soft: #EAF1FE;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #E8EEF9; --muted: #A9B6CC; --bg: #0C1220; --card: #141D2E; --line: #24304A; --soft: #172544; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+  body { margin: 0; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+         color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased; }
+  a { color: var(--blue); }
+  header.top { position: sticky; top: 0; z-index: 5; backdrop-filter: saturate(1.4) blur(10px);
+               background: color-mix(in srgb, var(--bg) 82%, transparent); border-bottom: 1px solid var(--line); }
+  .bar { max-width: 860px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; letter-spacing: -0.3px; color: var(--ink); text-decoration: none; }
+  .langs { margin-left: auto; display: flex; gap: 4px; background: var(--soft); padding: 4px; border-radius: 999px; }
+  .langs a { text-decoration: none; font-weight: 700; font-size: 14px; padding: 6px 14px; border-radius: 999px; color: var(--muted); }
+  .langs a:hover { color: var(--ink); }
+  .hero { max-width: 860px; margin: 0 auto; padding: 48px 20px 8px; }
+  .hero h1 { margin: 0; font-size: clamp(30px, 5vw, 44px); line-height: 1.1; letter-spacing: -1.2px; }
+  .hero h1 em { font-style: normal; color: var(--orange); }
+  .meta { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .pill { font-size: 13.5px; font-weight: 600; color: var(--muted); background: var(--card); border: 1px solid var(--line); padding: 5px 12px; border-radius: 999px; }
+  main { max-width: 860px; margin: 0 auto; padding: 16px 20px 64px; }
+  section.lang { background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 28px clamp(20px, 4vw, 40px) 12px; margin-top: 24px; }
+  section.lang > h2 { margin: 0 0 6px; font-size: 24px; letter-spacing: -0.4px; display: flex; align-items: center; gap: 10px; }
+  section.lang > h2 .flag { font-size: 13px; font-weight: 800; letter-spacing: 1px; color: #fff; background: var(--blue); border-radius: 8px; padding: 3px 8px; }
+  .summary { margin: 18px 0 8px; padding: 16px 18px; border-radius: 16px; background: var(--soft); border-left: 4px solid var(--orange); }
+  .summary strong { display: block; margin-bottom: 4px; }
+  .summary ul { margin: 6px 0 0; padding-left: 20px; }
+  nav.toc { margin: 18px 0 4px; }
+  nav.toc ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 28px; font-size: 15px; }
+  @media (max-width: 600px) { nav.toc ol { columns: 1; } }
+  nav.toc a { text-decoration: none; }
+  nav.toc a:hover { text-decoration: underline; }
+  h3 { margin: 30px 0 6px; font-size: 18px; letter-spacing: -0.2px; display: flex; gap: 10px; align-items: baseline; }
+  h3 .n { color: var(--blue); font-variant-numeric: tabular-nums; min-width: 1.6em; }
+  p, li { color: var(--ink); }
+  section.lang p, section.lang li { color: color-mix(in srgb, var(--ink) 88%, var(--muted)); }
+  section.lang ul { padding-left: 22px; }
+  .warn { padding: 14px 16px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--orange) 45%, transparent);
+          background: color-mix(in srgb, var(--orange) 9%, transparent); }
+  footer { max-width: 860px; margin: 0 auto; padding: 0 20px 48px; color: var(--muted); font-size: 14px; text-align: center; }
+  .top-link { display: inline-block; margin: 14px 0 18px; font-size: 14px; font-weight: 600; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="#">
+      <svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true">
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F7BF7"/><stop offset="1" stop-color="#1550C4"/></linearGradient>
+          <radialGradient id="ball" gradientUnits="userSpaceOnUse" cx="75.2" cy="24.6" r="12"><stop offset="0" stop-color="#FFC48A"/><stop offset="0.55" stop-color="#FF8A3D"/><stop offset="1" stop-color="#F06A18"/></radialGradient>
+        </defs>
+        <rect width="100" height="100" rx="26" fill="url(#bg)"/>
+        <rect x="22" y="22" width="56" height="56" rx="16" fill="#fff" fill-opacity="0.16" transform="rotate(-9 50 50)"/>
+        <path d="M27 51 L42 66 L67 37" transform="translate(2 3.5)" stroke="#0E3E9E" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <path d="M27 51 L42 66 L67 37" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <circle cx="80" cy="30.5" r="8" fill="#0E3E9E"/><circle cx="78" cy="27" r="8" fill="url(#ball)"/>
+        <circle cx="75.5" cy="24.5" r="2.4" fill="#fff" fill-opacity=".85"/>
+      </svg>
+      Beres
+    </a>
+    <div class="langs" role="navigation" aria-label="Language">
+      <a href="#en" hreflang="en">English</a>
+      <a href="#id" hreflang="id">Indonesia</a>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>Terms of Service<br><em>Persyaratan Layanan</em></h1>
+  <div class="meta">
+    <span class="pill">Effective / Berlaku: 5 December 2026</span>
+    <span class="pill">App: Beres (com.beres.devicecleaner)</span>
+    <span class="pill">Contact: <a href="mailto:dios.dev.five@gmail.com">dios.dev.five@gmail.com</a></span>
+  </div>
+</div>
+
+<main>
+
+<!-- ============================== ENGLISH ============================== -->
+<section class="lang" id="en" lang="en">
+  <h2><span class="flag">EN</span> English</h2>
+
+  <div class="summary">
+    <strong>In short</strong>
+    <ul>
+      <li>Beres helps you find files to delete; <b>you</b> decide what is deleted, and deletions are permanent.</li>
+      <li>Your photos and files are analyzed on your device and never uploaded.</li>
+      <li>The free version shows ads. Beres Pro is sold through Google Play and can be cancelled there at any time.</li>
+    </ul>
+  </div>
+
+  <nav class="toc" aria-label="Contents">
+    <ol>
+      <li><a href="#en-1">Agreement</a></li>
+      <li><a href="#en-2">What Beres does</a></li>
+      <li><a href="#en-3">Deletions are your decision</a></li>
+      <li><a href="#en-4">Free version and ads</a></li>
+      <li><a href="#en-5">Beres Pro, billing and cancellation</a></li>
+      <li><a href="#en-6">Refunds</a></li>
+      <li><a href="#en-7">Licence and acceptable use</a></li>
+      <li><a href="#en-8">Third-party services</a></li>
+      <li><a href="#en-9">Privacy</a></li>
+      <li><a href="#en-10">Disclaimer</a></li>
+      <li><a href="#en-11">Limitation of liability</a></li>
+      <li><a href="#en-12">Changes and termination</a></li>
+      <li><a href="#en-13">Governing law</a></li>
+      <li><a href="#en-14">Contact</a></li>
+    </ol>
+  </nav>
+
+  <h3 id="en-1"><span class="n">1.</span>Agreement</h3>
+  <p>These Terms of Service ("Terms") apply to the Beres Android app (package <code>com.beres.devicecleaner</code>), including Beres Pro. By installing or using Beres you agree to these Terms. If you do not agree, please do not use the app. "We" and "us" mean the developer of Beres; "you" means the person using the app.</p>
+
+  <h3 id="en-2"><span class="n">2.</span>What Beres does</h3>
+  <p>Beres scans the photos, videos and folders you give it access to and suggests items you may want to remove: exact duplicates, similar photos, large files and likely screenshots. All analysis runs on your device. Beres works only with the access Android grants it; it does not clean other apps' data, does not speed up your phone and does not guarantee any amount of freed storage.</p>
+  <p>Similar-photo groups and screenshot detection are suggestions based on how files look or where they are stored. They can be wrong, so always check before deleting.</p>
+
+  <h3 id="en-3"><span class="n">3.</span>Deletions are your decision</h3>
+  <div class="warn">
+    <p><b>Deleted files cannot be recovered by Beres.</b> Beres never selects or deletes anything on its own. Every deletion is started by you and confirmed in Android's own system dialog (or by the folder's file provider).</p>
+  </div>
+  <p>You are responsible for reviewing what you delete and for keeping backups of anything important. If your device or a cloud service keeps a "recently deleted" or trash folder, recovery depends on that service, not on Beres.</p>
+
+  <h3 id="en-4"><span class="n">4.</span>Free version and ads</h3>
+  <p>The free version of Beres is supported by ads served by Google AdMob. Where required by law (for example in the EEA, UK and Switzerland), Beres asks for your consent first, and you can change your choice at any time in <i>Settings → Ad privacy choices</i>. Some features, such as reviewing every similar-photo group, may require Beres Pro or watching an optional rewarded ad.</p>
+
+  <h3 id="en-5"><span class="n">5.</span>Beres Pro, billing and cancellation</h3>
+  <ul>
+    <li><b>What you get:</b> no ads and access to every similar-photo group, on devices signed in to the Google account that made the purchase.</li>
+    <li><b>Options:</b> a monthly or yearly subscription, or a one-time lifetime purchase. Prices are shown in Google Play in your local currency before you pay, including any applicable taxes.</li>
+    <li><b>Billing:</b> all payments are processed by Google Play. We never see your payment details.</li>
+    <li><b>Automatic renewal:</b> subscriptions renew automatically at the end of each period, at the then-current price, unless you cancel at least 24 hours before the renewal date.</li>
+    <li><b>Cancelling:</b> open Google Play → profile icon → <i>Payments &amp; subscriptions</i> → <i>Subscriptions</i> → Beres. Uninstalling the app does <b>not</b> cancel a subscription. After cancelling, Pro stays active until the end of the period you already paid for.</li>
+    <li><b>Price changes:</b> Google Play notifies you of subscription price increases in advance and, where required, asks for your consent.</li>
+    <li><b>Restoring:</b> use <i>Restore purchases</i> in the app on a device signed in to the same Google account.</li>
+    <li><b>Lifetime:</b> "lifetime" means for as long as we offer and support Beres on Google Play.</li>
+  </ul>
+
+  <h3 id="en-6"><span class="n">6.</span>Refunds</h3>
+  <p>Refunds are handled by Google Play under its refund policies. You can request one through Google Play, and you may also contact us. This does not limit any refund or withdrawal rights you have under consumer law in your country.</p>
+
+  <h3 id="en-7"><span class="n">7.</span>Licence and acceptable use</h3>
+  <p>We grant you a personal, non-exclusive, non-transferable licence to use Beres on Android devices you own or control, under these Terms and the Google Play Terms of Service. You may not copy, resell or redistribute the app, remove its notices, or reverse engineer it except where the law allows this. The Beres name, logo and app design belong to the developer. Open-source components are licensed under their own licences, listed in <i>Settings → Open-source licenses</i>.</p>
+
+  <h3 id="en-8"><span class="n">8.</span>Third-party services</h3>
+  <p>Beres uses Google Play (installation, updates and payments) and Google AdMob with the User Messaging Platform (ads and consent in the free version). Your use of these services is also governed by Google's terms: <a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a> and <a href="https://policies.google.com/technologies/ads">How Google uses information from sites or apps that use its services</a>.</p>
+
+  <h3 id="en-9"><span class="n">9.</span>Privacy</h3>
+  <p>How Beres handles data is described in the <a href="./">Privacy Policy</a>. In short: your media is analyzed on your device, Beres has no account system, and Beres itself does not upload your photos, files or file names.</p>
+
+  <h3 id="en-10"><span class="n">10.</span>Disclaimer</h3>
+  <p>Beres is provided "as is" and "as available". We work hard to make it accurate and safe, but we do not promise that it will be error-free, that every duplicate or similar photo will be found, or that results will meet your needs. Nothing in these Terms limits rights you have as a consumer that cannot be excluded by law.</p>
+
+  <h3 id="en-11"><span class="n">11.</span>Limitation of liability</h3>
+  <p>To the extent permitted by law, we are not liable for loss of data, files or photos resulting from deletions you confirmed, or for indirect or consequential damages. Our total liability for any claim relating to Beres is limited to the amount you paid for Beres Pro in the 12 months before the claim. These limits do not apply where the law does not allow them, for example for intent or gross negligence.</p>
+
+  <h3 id="en-12"><span class="n">12.</span>Changes and termination</h3>
+  <p>We may update Beres, change or remove features, or update these Terms. When we change these Terms, we will update the date at the top; for significant changes we will also show a notice in the app before they take effect. If we stop offering Beres, active subscriptions will not renew. You can stop using Beres at any time by uninstalling it (and cancelling any subscription in Google Play).</p>
+
+  <h3 id="en-13"><span class="n">13.</span>Governing law</h3>
+  <p>These Terms are governed by the laws of the Republic of Indonesia. If you are a consumer living elsewhere, you keep the protection of the mandatory consumer laws of your country of residence and may bring claims in its courts. If the English and Indonesian versions differ, the version in the language of your country applies to you; otherwise the English version applies.</p>
+
+  <h3 id="en-14"><span class="n">14.</span>Contact</h3>
+  <p>Questions about these Terms or Beres Pro: <a href="mailto:dios.dev.five@gmail.com">dios.dev.five@gmail.com</a>.</p>
+
+  <a class="top-link" href="#">↑ Back to top</a>
+</section>
+
+<!-- ============================== INDONESIA ============================== -->
+<section class="lang" id="id" lang="id">
+  <h2><span class="flag">ID</span> Bahasa Indonesia</h2>
+
+  <div class="summary">
+    <strong>Ringkasnya</strong>
+    <ul>
+      <li>Beres membantu menemukan file yang bisa dihapus; <b>kamu</b> yang memutuskan apa yang dihapus, dan penghapusan bersifat permanen.</li>
+      <li>Foto dan file kamu dianalisis di perangkat dan tidak pernah diunggah.</li>
+      <li>Versi gratis menampilkan iklan. Beres Pro dijual lewat Google Play dan bisa dibatalkan di sana kapan saja.</li>
+    </ul>
+  </div>
+
+  <nav class="toc" aria-label="Daftar isi">
+    <ol>
+      <li><a href="#id-1">Perjanjian</a></li>
+      <li><a href="#id-2">Apa yang dilakukan Beres</a></li>
+      <li><a href="#id-3">Penghapusan adalah keputusanmu</a></li>
+      <li><a href="#id-4">Versi gratis dan iklan</a></li>
+      <li><a href="#id-5">Beres Pro, tagihan dan pembatalan</a></li>
+      <li><a href="#id-6">Pengembalian dana</a></li>
+      <li><a href="#id-7">Lisensi dan penggunaan yang diizinkan</a></li>
+      <li><a href="#id-8">Layanan pihak ketiga</a></li>
+      <li><a href="#id-9">Privasi</a></li>
+      <li><a href="#id-10">Penafian</a></li>
+      <li><a href="#id-11">Batasan tanggung jawab</a></li>
+      <li><a href="#id-12">Perubahan dan penghentian</a></li>
+      <li><a href="#id-13">Hukum yang berlaku</a></li>
+      <li><a href="#id-14">Kontak</a></li>
+    </ol>
+  </nav>
+
+  <h3 id="id-1"><span class="n">1.</span>Perjanjian</h3>
+  <p>Persyaratan Layanan ini ("Persyaratan") berlaku untuk aplikasi Android Beres (paket <code>com.beres.devicecleaner</code>), termasuk Beres Pro. Dengan menginstal atau menggunakan Beres, kamu menyetujui Persyaratan ini. Jika tidak setuju, mohon jangan gunakan aplikasi ini. "Kami" berarti developer Beres; "kamu" berarti orang yang menggunakan aplikasi.</p>
+
+  <h3 id="id-2"><span class="n">2.</span>Apa yang dilakukan Beres</h3>
+  <p>Beres memindai foto, video, dan folder yang kamu izinkan untuk diakses, lalu menyarankan item yang mungkin ingin kamu hapus: duplikat persis, foto mirip, file besar, dan kemungkinan screenshot. Semua analisis berjalan di perangkatmu. Beres hanya bekerja dengan akses yang diberikan Android; Beres tidak membersihkan data aplikasi lain, tidak mempercepat HP, dan tidak menjamin jumlah memori yang bisa dikosongkan.</p>
+  <p>Grup foto mirip dan deteksi screenshot adalah saran berdasarkan tampilan file atau lokasi penyimpanannya. Saran ini bisa keliru, jadi selalu periksa sebelum menghapus.</p>
+
+  <h3 id="id-3"><span class="n">3.</span>Penghapusan adalah keputusanmu</h3>
+  <div class="warn">
+    <p><b>File yang sudah dihapus tidak bisa dipulihkan oleh Beres.</b> Beres tidak pernah memilih atau menghapus apa pun sendiri. Setiap penghapusan dimulai olehmu dan dikonfirmasi di dialog sistem Android (atau oleh penyedia file folder tersebut).</p>
+  </div>
+  <p>Kamu bertanggung jawab memeriksa apa yang dihapus dan menyimpan cadangan untuk file yang penting. Jika perangkat atau layanan cloud-mu punya folder "baru dihapus" atau sampah, pemulihan bergantung pada layanan itu, bukan pada Beres.</p>
+
+  <h3 id="id-4"><span class="n">4.</span>Versi gratis dan iklan</h3>
+  <p>Versi gratis Beres didukung oleh iklan dari Google AdMob. Jika diwajibkan oleh hukum (misalnya di EEA, Inggris Raya, dan Swiss), Beres meminta persetujuanmu terlebih dahulu, dan kamu bisa mengubah pilihan kapan saja di <i>Setelan → Pilihan privasi iklan</i>. Beberapa fitur, seperti meninjau semua grup foto mirip, mungkin memerlukan Beres Pro atau menonton iklan berhadiah yang bersifat opsional.</p>
+
+  <h3 id="id-5"><span class="n">5.</span>Beres Pro, tagihan dan pembatalan</h3>
+  <ul>
+    <li><b>Yang kamu dapat:</b> tanpa iklan dan akses ke semua grup foto mirip, di perangkat yang masuk dengan akun Google yang melakukan pembelian.</li>
+    <li><b>Pilihan:</b> langganan bulanan atau tahunan, atau pembelian sekali bayar seumur hidup. Harga ditampilkan di Google Play dalam mata uang lokal sebelum kamu membayar, termasuk pajak yang berlaku.</li>
+    <li><b>Tagihan:</b> semua pembayaran diproses oleh Google Play. Kami tidak pernah melihat detail pembayaranmu.</li>
+    <li><b>Perpanjangan otomatis:</b> langganan diperpanjang otomatis di akhir setiap periode dengan harga yang berlaku saat itu, kecuali kamu membatalkannya paling lambat 24 jam sebelum tanggal perpanjangan.</li>
+    <li><b>Cara membatalkan:</b> buka Google Play → ikon profil → <i>Pembayaran &amp; langganan</i> → <i>Langganan</i> → Beres. Meng-uninstall aplikasi <b>tidak</b> membatalkan langganan. Setelah dibatalkan, Pro tetap aktif sampai akhir periode yang sudah dibayar.</li>
+    <li><b>Perubahan harga:</b> Google Play memberi tahu kenaikan harga langganan lebih dulu dan, jika diwajibkan, meminta persetujuanmu.</li>
+    <li><b>Memulihkan pembelian:</b> gunakan <i>Pulihkan pembelian</i> di aplikasi pada perangkat yang masuk dengan akun Google yang sama.</li>
+    <li><b>Seumur hidup:</b> "seumur hidup" berarti selama kami masih menawarkan dan mendukung Beres di Google Play.</li>
+  </ul>
+
+  <h3 id="id-6"><span class="n">6.</span>Pengembalian dana</h3>
+  <p>Pengembalian dana ditangani oleh Google Play sesuai kebijakan pengembalian dana mereka. Kamu bisa mengajukannya lewat Google Play, dan juga bisa menghubungi kami. Ketentuan ini tidak membatasi hak pengembalian dana atau pembatalan yang kamu miliki menurut hukum perlindungan konsumen di negaramu.</p>
+
+  <h3 id="id-7"><span class="n">7.</span>Lisensi dan penggunaan yang diizinkan</h3>
+  <p>Kami memberimu lisensi pribadi, non-eksklusif, dan tidak dapat dialihkan untuk menggunakan Beres di perangkat Android yang kamu miliki atau kendalikan, sesuai Persyaratan ini dan Persyaratan Layanan Google Play. Kamu tidak boleh menyalin, menjual kembali, atau mendistribusikan ulang aplikasi, menghapus pemberitahuan di dalamnya, atau melakukan rekayasa balik kecuali diizinkan oleh hukum. Nama, logo, dan desain aplikasi Beres adalah milik developer. Komponen open-source dilisensikan dengan lisensinya masing-masing, yang tercantum di <i>Setelan → Lisensi open-source</i>.</p>
+
+  <h3 id="id-8"><span class="n">8.</span>Layanan pihak ketiga</h3>
+  <p>Beres menggunakan Google Play (instalasi, pembaruan, dan pembayaran) serta Google AdMob dengan User Messaging Platform (iklan dan persetujuan di versi gratis). Penggunaan layanan ini juga diatur oleh ketentuan Google: <a href="https://play.google.com/about/play-terms/">Persyaratan Layanan Google Play</a> dan <a href="https://policies.google.com/technologies/ads">Cara Google menggunakan informasi dari situs atau aplikasi yang menggunakan layanannya</a>.</p>
+
+  <h3 id="id-9"><span class="n">9.</span>Privasi</h3>
+  <p>Cara Beres menangani data dijelaskan di <a href="./">Kebijakan Privasi</a>. Singkatnya: media kamu dianalisis di perangkat, Beres tidak punya sistem akun, dan Beres sendiri tidak mengunggah foto, file, atau nama file kamu.</p>
+
+  <h3 id="id-10"><span class="n">10.</span>Penafian</h3>
+  <p>Beres disediakan "sebagaimana adanya" dan "sebagaimana tersedia". Kami berusaha keras agar Beres akurat dan aman, tetapi kami tidak menjamin Beres bebas dari kesalahan, bahwa setiap duplikat atau foto mirip pasti ditemukan, atau bahwa hasilnya sesuai kebutuhanmu. Tidak ada dalam Persyaratan ini yang membatasi hakmu sebagai konsumen yang tidak dapat dikecualikan oleh hukum.</p>
+
+  <h3 id="id-11"><span class="n">11.</span>Batasan tanggung jawab</h3>
+  <p>Sejauh diizinkan oleh hukum, kami tidak bertanggung jawab atas hilangnya data, file, atau foto akibat penghapusan yang kamu konfirmasi, atau atas kerugian tidak langsung. Total tanggung jawab kami atas klaim apa pun terkait Beres terbatas pada jumlah yang kamu bayarkan untuk Beres Pro dalam 12 bulan sebelum klaim tersebut. Batasan ini tidak berlaku jika hukum tidak mengizinkannya, misalnya untuk kesengajaan atau kelalaian berat.</p>
+
+  <h3 id="id-12"><span class="n">12.</span>Perubahan dan penghentian</h3>
+  <p>Kami dapat memperbarui Beres, mengubah atau menghapus fitur, atau memperbarui Persyaratan ini. Jika Persyaratan berubah, tanggal di bagian atas akan diperbarui; untuk perubahan yang signifikan kami juga akan menampilkan pemberitahuan di aplikasi sebelum perubahan berlaku. Jika kami berhenti menawarkan Beres, langganan yang aktif tidak akan diperpanjang. Kamu bisa berhenti menggunakan Beres kapan saja dengan meng-uninstall-nya (dan membatalkan langganan di Google Play).</p>
+
+  <h3 id="id-13"><span class="n">13.</span>Hukum yang berlaku</h3>
+  <p>Persyaratan ini diatur oleh hukum Republik Indonesia. Jika kamu adalah konsumen yang tinggal di negara lain, kamu tetap mendapat perlindungan dari hukum perlindungan konsumen yang wajib berlaku di negara tempat tinggalmu dan dapat mengajukan klaim di pengadilan negara tersebut. Jika versi bahasa Inggris dan bahasa Indonesia berbeda, versi dalam bahasa negaramu yang berlaku untukmu; selain itu, versi bahasa Inggris yang berlaku.</p>
+
+  <h3 id="id-14"><span class="n">14.</span>Kontak</h3>
+  <p>Pertanyaan tentang Persyaratan ini atau Beres Pro: <a href="mailto:dios.dev.five@gmail.com">dios.dev.five@gmail.com</a>.</p>
+
+  <a class="top-link" href="#">↑ Kembali ke atas</a>
+</section>
+
+</main>
+
+<footer>
+  © 2026 Beres · <a href="./">Privacy Policy / Kebijakan Privasi</a> · <a href="mailto:dios.dev.five@gmail.com">dios.dev.five@gmail.com</a>
+</footer>
+
+</body>
+</html>
